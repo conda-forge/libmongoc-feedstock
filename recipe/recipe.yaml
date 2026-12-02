@@ -1,6 +1,6 @@
 context:
   name: libmongoc
-  version: "2.5.10"
+  version: "2.6.0"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/mongodb/mongo-c-driver/releases/download/${{ version }}/mongo-c-driver-${{ version }}.tar.gz
-  sha256: 4ffc91ffc7f9811446bbfa467ca3f89d4372f72c8a2c6a0830631a6da09d14d6
+  sha256: 033edc3ee4e05206cb8863e6f4bd249b8366d0568b1ddb0712cff6b714a5ae76
   patches:
     # conda-forge's libbson ships no static library; don't require it
     - fix-static-dep.patch
